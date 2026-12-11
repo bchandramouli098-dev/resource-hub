@@ -1,0 +1,39 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b1a"/>
+      <stop offset="50%" stop-color="#0a1630"/>
+      <stop offset="100%" stop-color="#020611"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#00d4ff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M 80 0 L 0 0 0 80" fill="none" stroke="#7dd3fc" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <rect width="1920" height="1080" fill="url(#grid)"/>
+  <circle cx="1450" cy="280" r="220" fill="#00d4ff" fill-opacity="0.05" filter="url(#blur)"/>
+  <circle cx="430" cy="760" r="260" fill="#7c3aed" fill-opacity="0.06" filter="url(#blur)"/>
+  <path d="M0 760 C300 700, 500 900, 820 820 C1120 740, 1280 620, 1920 700" fill="none" stroke="#00d4ff" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M0 790 C320 740, 520 930, 860 850 C1140 770, 1320 660, 1920 740" fill="none" stroke="#7c3aed" stroke-opacity="0.14" stroke-width="2"/>
+  <g stroke="#8be9ff" stroke-opacity="0.35" stroke-width="1.2" fill="none">
+    <polygon points="960,220 1120,320 1120,520 960,620 800,520 800,320"/>
+    <polygon points="960,280 1065,345 1065,495 960,560 855,495 855,345"/>
+    <circle cx="960" cy="420" r="70"/>
+    <path d="M960 280 L960 350 M960 490 L960 560 M855 345 L890 370 M1065 345 L1030 370 M855 495 L890 470 M1065 495 L1030 470"/>
+  </g>
+  <g fill="#00d4ff">
+    <circle cx="960" cy="220" r="4"/><circle cx="1120" cy="320" r="4"/><circle cx="1120" cy="520" r="4"/>
+    <circle cx="960" cy="620" r="4"/><circle cx="800" cy="520" r="4"/><circle cx="800" cy="320" r="4"/>
+    <circle cx="960" cy="420" r="5" fill="#a78bfa"/>
+  </g>
+  <text x="960" y="760" font-family="Consolas, 'Courier New', monospace" font-size="44" fill="#dbeafe" text-anchor="middle" letter-spacing="8">BLUE TEAM</text>
+  <text x="960" y="805" font-family="Consolas, 'Courier New', monospace" font-size="18" fill="#93c5fd" text-anchor="middle" letter-spacing="5">DETECT  •  VALIDATE  •  RESPOND  •  DOCUMENT</text>
+  <text x="960" y="1015" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#64748b" text-anchor="middle" letter-spacing="3">CHANDRA RESOURCE HUB  |  ORIGINAL WALLPAPER  |  CC BY 4.0</text>
+  <rect x="660" y="735" width="600" height="2" fill="url(#glow)" opacity="0.8"/>
+</svg>

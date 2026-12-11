@@ -2,6 +2,9 @@
 
 Curated legal/free AI-ML resources for learning and building.
 
+## In this folder
+- [AI for SOC Notes](./AI-for-SOC-Notes.md) - safe/practical way to use AI in SOC work.
+
 ## Learn
 - Google Machine Learning Crash Course - https://developers.google.com/machine-learning/crash-course
 - Microsoft Learn AI skills - https://learn.microsoft.com/training/browse/?subjects=artificial-intelligence
@@ -21,4 +24,4 @@ Curated legal/free AI-ML resources for learning and building.
 
 ## My note
 Learn by building small projects: log classifier, phishing text detector, anomaly-basics on sample data. Keep datasets legal.
-For security folks: AI is useful, but don''t trust outputs blindly - validate like you validate an alert.
+For security folks: AI is useful, but don't trust outputs blindly - validate like you validate an alert.
