@@ -1,0 +1,24 @@
+﻿# AI / ML (Practical)
+
+Curated legal/free AI-ML resources for learning and building.
+
+## Learn
+- Google Machine Learning Crash Course - https://developers.google.com/machine-learning/crash-course
+- Microsoft Learn AI skills - https://learn.microsoft.com/training/browse/?subjects=artificial-intelligence
+- fast.ai (practical deep learning) - https://www.fast.ai/
+- Kaggle Learn (short free courses) - https://www.kaggle.com/learn
+- Hugging Face Learn - https://huggingface.co/learn
+
+## Tools / Libraries
+- scikit-learn - https://scikit-learn.org/
+- PyTorch - https://pytorch.org/
+- TensorFlow - https://www.tensorflow.org/
+- Hugging Face (models/datasets; check licenses per item) - https://huggingface.co/
+
+## Hands-on (legal/free)
+- Google Colab (free tier) - https://colab.research.google.com/
+- Kaggle Notebooks (free tier) - https://www.kaggle.com/code
+
+## My note
+Learn by building small projects: log classifier, phishing text detector, anomaly-basics on sample data. Keep datasets legal.
+For security folks: AI is useful, but don''t trust outputs blindly - validate like you validate an alert.

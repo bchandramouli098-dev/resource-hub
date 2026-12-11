@@ -1,0 +1,31 @@
+﻿# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets / personal
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*credentials*
+*secret*
+
+# Personal/sensitive job-hunt data
+job_hunter/data/profile_facts.json
+job_hunter/data/portal_otp_pending.json
+job_hunter/data/daily_applications_*.csv
+job_hunter/data/application_log.csv
+job_hunter/data/portal_accounts.json
+
+# Resumes / personal docs
+*.pdf
+*.docx
+Kiranamu_Bill.txt
+
+# Archives/temp
+*.zip
+*.7z
+*.tmp
