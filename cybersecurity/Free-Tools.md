@@ -25,6 +25,7 @@ Legal/free tools worth knowing. I picked these because they are useful in real S
 - **Cortex** - observable analysis/responders (pairs with TheHive ecosystem). https://github.com/TheHive-Project/Cortex
 - **Shuffle** - SOAR workflows (open-source edition). https://shuffler.io/
 - **DFIR-IRIS** - incident/case management (open-source). https://dfir-iris.org/
+- **MISP** - threat intelligence sharing/correlation platform (open source). https://www.misp-project.org/
 
 ## Malware / Analysis labs
 - **REMnux** - Linux toolkit for malware analysis. https://remnux.org/
@@ -43,5 +44,6 @@ Legal/free tools worth knowing. I picked these because they are useful in real S
 - **Sysmon**: Microsoft Sysinternals Sysmon remains a key Windows telemetry source; Windows 11/Server 2025 also includes built-in Sysmon as an optional feature (off by default) per Microsoft docs. Sysmon gives telemetry, not detections.
 - **Wazuh**: `4.14.x` is the stable line; Wazuh 5.0 is in release-candidate stage (major architecture/rule changes). For labs, stable is usually less pain.
 - **osquery**: still actively maintained (5.x line). Best when you have a place to send/query results.
+- **MISP**: v3.0 release announced (Dec 2026) - major UI/workflow update; useful open-source platform for threat intel/correlation (self-hosted).
 
 *My take: don't install everything. Pick 1 SIEM (Wazuh/Elastic stack) + 1 endpoint telemetry source (Sysmon/osquery/Velociraptor) + 1 network tool (Zeek or Suricata), then practice real investigations.*
