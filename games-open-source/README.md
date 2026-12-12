@@ -20,12 +20,16 @@ Only open-source or legitimately free games.
 - **Xonotic** (arena FPS) - https://xonotic.org/
 - **OpenRA** (classic RTS reimagined: C&C/RA/Dune) - https://www.openra.net/
 - **Veloren** (open-source voxel RPG) - https://veloren.net/
+- **Freeciv** (turn-based empire strategy) - https://www.freeciv.org/
 
 ## 2026 quick picks (my take)
 - **Want quick fun:** SuperTuxKart, Xonotic
-- **Want strategy:** 0 A.D., OpenTTD, Battle for Wesnoth
+- **Want strategy:** 0 A.D., OpenTTD, Battle for Wesnoth, Freeciv
 - **Want deep/time-sink:** Endless Sky, CDDA, Mindustry
 - **Want moddable sandbox:** Luanti
+
+## 2026 note (checked)
+- **0 A.D. Release 28 “Boiorix”** was announced (Feb 2026) on the official project site - good example of a long-running open-source game still actively shipping. https://play0ad.com/
 
 ## Rule
 Link official project pages/repos. Don''t upload copyrighted game assets.
