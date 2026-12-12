@@ -4,6 +4,7 @@ Curated legal/free AI-ML resources for learning and building.
 
 ## In this folder
 - [AI for SOC Notes](./AI-for-SOC-Notes.md) - safe/practical way to use AI in SOC work.
+- [url_features.py](./url_features.py) - small defensive script to extract URL features (no network calls).
 
 ## Learn
 - Google Machine Learning Crash Course - https://developers.google.com/machine-learning/crash-course

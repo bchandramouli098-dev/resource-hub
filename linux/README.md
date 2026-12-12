@@ -4,6 +4,7 @@ Practical Linux learning resources.
 
 ## In this folder
 - [Linux Triage Cheat Sheet](./Linux-Triage-Cheat-Sheet.md) - quick commands for basic triage.
+- [Real Problem: Too Many Failed SSH Logins](./failed-ssh-login-problem.md) - real investigation flow + commands.
 
 ## Learn
 - Linux Journey - https://linuxjourney.com/

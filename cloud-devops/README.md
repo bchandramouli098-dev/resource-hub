@@ -2,6 +2,7 @@
 
 ## In this folder
 - [Cloud Security Basics Checklist](./Cloud-Security-Basics-Checklist.md) - identity/logging/network/storage basics.
+- [IAM Least Privilege Example](./iam-least-privilege-example.md) - real AWS-style JSON policy example.
 
 ## Learn / References
 - Kubernetes docs - https://kubernetes.io/docs/home/
