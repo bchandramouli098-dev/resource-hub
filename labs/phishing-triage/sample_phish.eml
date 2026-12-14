@@ -1,0 +1,19 @@
+﻿From: "IT Support" <it-support@micros0ft-helpdesk.com>
+To: chandra.mouli@example.com
+Subject: Urgent: Password Expiry - Verify Your Account Now
+Date: Fri, 12 Dec 2026 09:14:22 +0530
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+Received: from mail.micros0ft-helpdesk.com (45.155.204.22)
+
+Hello,
+
+Your mailbox password will expire today. To avoid account suspension, verify your account immediately:
+
+https://micros0ft-login-secure.example.verify-account[.]com/login?user=chandra.mouli@example.com
+
+If you did not request this, contact support at support@micros0ft-helpdesk.com.
+
+Regards,
+IT Support Team

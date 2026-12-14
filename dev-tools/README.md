@@ -19,3 +19,6 @@ Useful free/open-source tools for developers.
 ## 2026 note (checked)
 - For Python projects, **uv** (Astral) is a fast open-source package/project manager worth watching: https://github.com/astral-sh/uv
 - For API testing in Git, **Bruno** stores collections as plain files (open source): https://www.usebruno.com/
+
+## SOC/dev workflow tip
+Before trusting a tool in investigations, test it on sample data and note the version. Reproducible tooling = reproducible evidence.

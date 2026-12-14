@@ -1,0 +1,16 @@
+day,focus,task,resource,output,evidence_link,status
+1,Linux,Practice file permissions chmod/chown/umask,linux/linux-permissions-practice.md,Command notes + screenshots,,todo
+2,Linux,Triage logs with journalctl,linux/journalctl-triage-cheatsheet.md,5 real commands + when to use,,todo
+3,SOC,Run auth-log triage lab,labs/auth-log-triage/README.md,Timeline + IOCs + verdict,,todo
+4,SOC,Run phishing triage lab,labs/phishing-triage/README.md,Phishing report with defanged IOCs,,todo
+5,Detection,Run Sysmon detection lab,labs/sysmon-detection/README.md,Findings + tuning note,,todo
+6,SIEM,Study Sigma rule format,https://github.com/SigmaHQ/sigma,Write 1 mini detection note,,todo
+7,Cloud,Review cloud incident checklist,cloud-devops/cloud-incident-triage-checklist.md,Mock incident response notes,,todo
+8,DevOps,Run Docker troubleshooting drill,cloud-devops/docker-troubleshooting-real-problems.md,Fix 1 broken container case,,todo
+9,Python,Use ioc_extract.py on sample text,scripts/ioc_extract.py,Defanged IOC list,,todo
+10,Python,Use log_timeline.py on two logs,scripts/log_timeline.py,Merged timeline,,todo
+11,Python,Filter Sysmon JSONL for suspicious fields,scripts/jsonl_filter.py,Filtered evidence output,,todo
+12,AI-ML,Run URL feature extractor,ai-ml/url_features.py,Feature output for 5 URLs,,todo
+13,AI-ML,Run log anomaly scorer on sample counts,ai-ml/log_anomaly_score.py,Flagged spike rows + explanation,,todo
+14,Dev-Tools,Run precommit secrets check,dev-tools/precommit_secrets_check.py,Clean scan report,,todo
+15,SOC,Write case notes using SOC template,productivity/SOC-Shift-Handoff-Template.md,Completed mock handoff,,todo

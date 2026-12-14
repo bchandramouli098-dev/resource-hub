@@ -1,16 +1,20 @@
 ﻿# Cloud / DevOps
 
 ## In this folder
-- [Cloud Security Basics Checklist](./Cloud-Security-Basics-Checklist.md) - identity/logging/network/storage basics.
-- [IAM Least Privilege Example](./iam-least-privilege-example.md) - real AWS-style JSON policy example.
+- [Docker Troubleshooting (Real Problems)](./docker-troubleshooting-real-problems.md) - practical fixes.
+- [Cloud Incident Triage Checklist](./cloud-incident-triage-checklist.md) - first-response checklist for cloud alerts.
 
-## Learn / References
-- Kubernetes docs - https://kubernetes.io/docs/home/
-- Terraform docs - https://developer.hashicorp.com/terraform/docs
-- OpenTofu (open-source Terraform fork) - https://opentofu.org/
-- Prometheus - https://prometheus.io/
-- Grafana - https://grafana.com/
-- The Twelve-Factor App - https://12factor.net/
+## Learn (legal/free)
+- AWS Skill Builder (free digital courses; check access label) - https://skillbuilder.aws/
+- Microsoft Learn (Azure) - https://learn.microsoft.com/training/azure/
+- Google Cloud Skills Boost - https://www.cloudskillsboost.google/
+- Linux Foundation free courses (DevOps/SRE/Kubernetes) - https://training.linuxfoundation.org/resources/?_sft_content_type=free-course
+
+## Hands-on (free tiers / legal)
+- AWS Free Tier (account required) - https://aws.amazon.com/free/
+- Azure Free Account (account required) - https://azure.microsoft.com/free/
+- Google Cloud Free Tier (account required) - https://cloud.google.com/free
+- Play with Docker (free sandbox) - https://labs.play-with-docker.com/
 
 ## My note
-Before fancy tools: get IAM, logs, network boundaries, and backups right. Most cloud incidents start with basics.
+Cloud security incidents move fast. Collect identity logs (CloudTrail/Entra/Activity), check IAM changes, snapshot evidence, then contain. No guessing from console screenshots alone.

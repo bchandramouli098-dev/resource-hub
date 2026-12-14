@@ -1,19 +1,14 @@
 ﻿# Linux
 
-Practical Linux learning resources.
-
 ## In this folder
-- [Linux Triage Cheat Sheet](./Linux-Triage-Cheat-Sheet.md) - quick commands for basic triage.
-- [Real Problem: Too Many Failed SSH Logins](./failed-ssh-login-problem.md) - real investigation flow + commands.
+- [Linux Permissions Practice](./linux-permissions-practice.md) - hands-on chmod/chown/umask practice.
+- [journalctl Triage Cheatsheet](./journalctl-triage-cheatsheet.md) - evidence-first service/log triage commands.
 
-## Learn
+## Learn (legal/free)
 - Linux Journey - https://linuxjourney.com/
-- The Linux Command Line (free book site) - https://linuxcommand.org/tlcl.php
-- OverTheWire Bandit (hands-on) - https://overthewire.org/wargames/bandit/
-- explainshell - https://explainshell.com/
-- Linux Foundation Training (free courses available) - https://training.linuxfoundation.org/resources/free-courses/
+- The Linux Command Line (free book) - https://linuxcommand.org/tlcl.php
+- OverTheWire Bandit (practice) - https://overthewire.org/wargames/bandit/
+- Linux Foundation: Introduction to Linux (LFS101) - https://training.linuxfoundation.org/training/introduction-to-linux/
 
-## Quick commands I use
-- `ps aux`, `top`, `ss -tulpn`, `journalctl -xe`, `grep -R`, `find / -name`, `chmod/chown`, `tar`, `curl`.
-
-*My note: learn Linux by breaking/fixing small things in a VM, not by memorizing commands.*
+## Notes
+Practice on a VM or WSL. Break things safely, then fix them.

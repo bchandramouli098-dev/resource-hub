@@ -1,0 +1,6 @@
+name,genre,license_note,official_url,platforms,why_included
+0 A.D.,RTS,Open-source (see official license page),https://play0ad.com/,Windows/Linux/macOS,Strategy/planning under pressure
+SuperTuxKart,Racing,Open-source GPL,https://supertuxkart.net/,Windows/Linux/macOS/Android,Short break; open-source project example
+Battle for Wesnoth,Turn-based strategy,Open-source GPL,https://www.wesnoth.org/,Windows/Linux/macOS,Strategic thinking
+OpenTTD,Simulation,Open-source GPL,https://www.openttd.org/,Windows/Linux/macOS,Systems/resource planning
+Mindustry,Tower defense/automation,Open-source GPL,https://mindustrygame.github.io/,Windows/Linux/macOS/Android,Automation/systems mindset

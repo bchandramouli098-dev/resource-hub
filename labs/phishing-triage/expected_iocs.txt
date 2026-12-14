@@ -1,0 +1,20 @@
+﻿=== IOC Extractor (safe) ===
+
+[IPv4] (1)
+45[.]155[.]204[.]22
+
+[URLs] (1)
+hxxps://micros0ft-login-secure[.]example[.]verify-account[[.]]com/login?user=chandra[.]mouli[@]example[.]com
+
+[Domains] (6)
+micros0ft-login-secure[.]example[.]verify-account[[.]]com
+micros0ft-helpdesk[.]com
+example[.]com
+chandra[.]mouli
+mail[.]micros0ft-helpdesk[.]com
+micros0ft-login-secure[.]example[.]verify
+
+[Emails] (3)
+it-support[@]micros0ft-helpdesk[.]com
+chandra[.]mouli[@]example[.]com
+support[@]micros0ft-helpdesk[.]com

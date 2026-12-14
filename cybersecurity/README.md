@@ -1,27 +1,42 @@
-﻿# Cybersecurity (Blue Team / SOC)
+﻿# Cybersecurity / SOC
 
-This section is built from a SOC analyst point of view: detect fast, validate context, respond clean, and document everything.
+Curated legal/free resources for learning and practice (Blue Team / SOC focus).
 
-## Start here
-- [SOC Alert Triage Checklist](./SOC-Alert-Triage-Checklist.md) - my first-pass triage flow.
-- [Incident Response Mini Guide](./Incident-Response-Mini-Guide.md) - practical IR flow for real incidents.
-- [Phishing Triage Playbook](./Phishing-Triage-Playbook.md) - email investigation flow.
-- [Email Alert Triage Playbook](./Email-Alert-Triage-Playbook.md) - quick mailbox/alert handling.
-- [Malware Alert Triage Notes](./Malware-Alert-Triage-Notes.md) - endpoint malware first response.
-- [SIEM Use Cases Starter](./SIEM-Use-Cases-Starter.md) - starter detections worth tuning first.
-- [Windows & Linux Investigation Commands](./Windows-Linux-Investigation-Commands.md) - quick triage commands.
-- [SOC Interview Q&A](./SOC-Interview-QA.md) - practical answers in my voice.
-- [Daily SOC Shift Notes Template](./Daily-SOC-Shift-Notes-Template.md) - handover/shift notes.
-- [SOC Home Lab Plan](./SOC-Home-Lab-Plan.md) - simple lab roadmap.
-- [Free & Open-Source Tools](./Free-Tools.md) - legal tools I'd actually evaluate in a SOC lab.
-- [Free Training & Labs](./Free-Training-and-Labs.md) - legal practice resources.
+## Start here (this repo)
+- [Incident Response Playbook (Starter)](./Incident-Response-Playbook-Starter.md)
+- [Phishing Triage Checklist](./Phishing-Triage-Checklist.md)
+- [Alert Triage Template](./Alert-Triage-Template.md)
+- [SIEM Query Starters](./SIEM-Query-Starters.md)
+- [Blue Team Tools Quick Reference](./Blue-Team-Tools-Quick-Reference.md)
+- [SOC L1 Daily Routine](./SOC-L1-Daily-Routine.md)
+- [Detection Engineering Notes](./Detection-Engineering-Notes.md)
+- [Case Study: SSH Brute-Force Triage](./case-study-bruteforce-triage.md)
+- [MISP v3.0.0 update (2026-03-17) - source links](./MISP-v3-what-changed-2026-03-17.md)
 
-## Focus areas
-- SIEM monitoring (Splunk / QRadar / Microsoft Sentinel concepts)
-- Alert triage and log correlation
-- Incident response and escalation
-- Threat hunting basics
-- Detection tuning and false-positive reduction
+## Reproducible labs
+- [Auth Log Triage Lab](../labs/auth-log-triage/README.md) - sample auth.log + expected output + triage steps.
 
-## My rule of thumb
-> An alert is not an incident until evidence says so. Good SOC work is calm, structured, and repeatable.
+## Free training / labs (legal)
+- CISA Learning (free, login.gov) - https://learning.cisa.gov/login/index.php
+- CISA free cybersecurity services & tools - https://www.cisa.gov/resources-tools/resources/free-cybersecurity-services-and-tools
+- CyberDefenders (free blue team labs) - https://cyberdefenders.org/
+- LetsDefend (hands-on blue team training) - https://letsdefend.io/
+- TryHackMe (free rooms available) - https://tryhackme.com/
+- Blue Team Labs Online (free + paid) - https://blueteamlabs.online/
+- Splunk free training (SOC/defense analyst, SIEM/SOAR/UBA courses) - https://www.splunk.com/en_us/training/free-courses/overview.html
+- Microsoft Sentinel Training Lab (official open-source lab with sample data + exercises) - https://github.com/Azure/Azure-Sentinel/tree/master/Tools/Sentinel-Training-Lab
+
+## Reference frameworks (official/free)
+- MITRE ATT&CK - https://attack.mitre.org/
+- NIST Cybersecurity Framework - https://www.nist.gov/cyberframework
+- OWASP - https://owasp.org/
+
+## Open-source tools worth knowing (legal)
+- Sigma (detection rules, shareable SIEM logic) - https://github.com/SigmaHQ/sigma
+- Wazuh (open-source SIEM/XDR) - https://wazuh.com/
+- Velociraptor (endpoint visibility/DFIR/hunting) - https://docs.velociraptor.app/
+- Sysmon (Windows telemetry) - https://learn.microsoft.com/sysinternals/downloads/sysmon
+
+## My note (SOC analyst voice)
+Learn by doing: take an alert/log sample, write the timeline, map to ATT&CK, and document evidence. Tools are secondary to good triage notes.
+When a "free lab" gives sample data, treat it like a real case: build a timeline, extract IOCs, write the verdict, then document what you would tune.

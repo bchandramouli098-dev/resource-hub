@@ -1,0 +1,15 @@
+﻿Total failed password events: 13
+
+Top users:
+     4  admin
+     4  root
+     1  test
+     1  ubuntu
+     1  oracle
+     1  postgres
+     1  deploy
+
+Top source IPs:
+     7  45.83.91.12
+     4  103.44.21.9
+     2  185.220.101.5

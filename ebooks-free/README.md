@@ -13,12 +13,20 @@ Only official/free/legal resources. No pirated uploads.
 - **NIST Cybersecurity Framework** - https://www.nist.gov/cyberframework
 - **MITRE ATT&CK** - https://attack.mitre.org/
 - **Sigma rules (detection content)** - https://github.com/SigmaHQ/sigma
+- **Wazuh documentation (open-source SIEM/XDR)** - https://documentation.wazuh.com/
 
 ## Free legal learning hubs (official/curated)
 - **NIST NICE: Free & Low Cost Online Cybersecurity Learning Content** - https://www.nist.gov/itl/applied-cybersecurity/nice/resources/online-learning-content
-- **CISA Learning** (free cyber training; eligibility may apply) - https://learning.cisa.gov/
+- **CISA Learning** (free cyber training; login.gov) - https://learning.cisa.gov/
+- **CISA NICCS Education & Training Catalog** - https://niccs.cisa.gov/education-training/catalog
 - **MITRE ATT&CK Training** - https://attack.mitre.org/resources/training/
 - **CyLab Security & Privacy Institute (CMU) - picoCTF / learning ecosystem** (legal/free learning) - https://picoctf.org/
+
+## Fresh free training (checked 2026, legal)
+- **Splunk Free Training** (SOC/defense analyst courses, SIEM/SOAR/UBA intros) - https://www.splunk.com/en_us/training/free-courses/overview.html
+- **Microsoft Sentinel Training Lab** (official open-source lab; deploys sample data + exercises) - https://github.com/Azure/Azure-Sentinel/tree/master/Tools/Sentinel-Training-Lab
+- **AWS Skill Builder** (900+ free digital courses; check access label per item) - https://skillbuilder.aws/
+- **Linux Foundation Free Courses** (DevOps/SRE/Linux/K8s; audit/free options) - https://training.linuxfoundation.org/resources/?_sft_content_type=free-course
 
 ## Notes
 - I prefer linking to official sources instead of re-uploading copies.

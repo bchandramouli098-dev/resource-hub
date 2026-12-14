@@ -11,6 +11,14 @@ I wanted one clean place where I (and others) can find useful, legal resources f
 - Simple folder structure so anyone can find things fast
 - Daily improvement mindset (add, verify, clean up - not dump junk)
 
+## Real work (reproducible)
+- [Labs](./labs/README.md) - sample logs + commands + expected output (run it yourself)
+- [Auth Log Triage Lab](./labs/auth-log-triage/README.md) + [Case Study](./cybersecurity/case-study-bruteforce-triage.md)
+- [Phishing Triage Lab](./labs/phishing-triage/README.md) - sample .eml + IOC extraction + triage report
+- [Sysmon Detection Lab](./labs/sysmon-detection/README.md) - sample Sysmon JSONL + suspicious-process detector
+- [Scripts](./scripts/README.md) - small Python utilities for SOC triage (IOC extract, hash, log timeline, failed-login finder, Sysmon detector)
+- [SOC Triage Flow diagram (SVG)](./wallpapers/soc-triage-flow.svg)
+
 ## Start here (SOC/Blue Team)
 - [Cybersecurity index](./cybersecurity/README.md)
 - [SOC Alert Triage Checklist](./cybersecurity/SOC-Alert-Triage-Checklist.md)
@@ -50,3 +58,4 @@ LinkedIn: https://www.linkedin.com/in/chandra-mouli-256965451
 
 ## License
 Original content in this repo is shared under CC BY 4.0 (see `LICENSE.md`). Third-party resources keep their own licenses.
+
