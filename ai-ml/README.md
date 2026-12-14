@@ -2,11 +2,13 @@
 
 Curated legal/free AI-ML resources for learning and building.
 
-## In this folder
+## In this folder (real files)
 - [AI for SOC Notes](./AI-for-SOC-Notes.md) - safe/practical way to use AI in SOC work.
-- [url_features.py](./url_features.py) - small defensive script to extract URL features (no network calls).
+- [url_features.py](./url_features.py) - defensive script to extract URL features (no network calls).
+- [log_anomaly_score.py](./log_anomaly_score.py) - z-score anomaly flagging for count-based logs/metrics (no ML deps).
+- [csv_quick_profile.py](./csv_quick_profile.py) - quick CSV profiler (missing values, uniques, numeric stats) without pandas.
 
-## Learn
+## Learn (legal/free)
 - Google Machine Learning Crash Course - https://developers.google.com/machine-learning/crash-course
 - Microsoft Learn AI skills - https://learn.microsoft.com/training/browse/?subjects=artificial-intelligence
 - fast.ai (practical deep learning) - https://www.fast.ai/
@@ -24,5 +26,4 @@ Curated legal/free AI-ML resources for learning and building.
 - Kaggle Notebooks (free tier) - https://www.kaggle.com/code
 
 ## My note
-Learn by building small projects: log classifier, phishing text detector, anomaly-basics on sample data. Keep datasets legal.
-For security folks: AI is useful, but don't trust outputs blindly - validate like you validate an alert.
+Build small, measurable projects: CSV profiling, baseline classifier, anomaly scoring, text classifier. Keep datasets legal and document assumptions.

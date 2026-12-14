@@ -1,0 +1,7 @@
+platform,course_name,url,topic,cost,certificate,notes,status
+CISA Learning,Incident Response (various),https://learning.cisa.gov/,Cybersecurity,Free,Yes (CISA),Login.gov required,planned
+Splunk,Free Training Courses,https://www.splunk.com/en_us/training/free-courses/overview.html,SIEM/SOC,Free,Some,Good SOC/SIEM basics,planned
+AWS Skill Builder,AWS Cloud Practitioner Essentials,https://skillbuilder.aws/,Cloud,Free digital,No,Check current access label,planned
+Linux Foundation,Introduction to Linux (LFS101),https://training.linuxfoundation.org/training/introduction-to-linux/,Linux,Free audit,Optional paid,Good baseline,planned
+Google,Machine Learning Crash Course,https://developers.google.com/machine-learning/crash-course,AI/ML,Free,No,Hands-on exercises,planned
+Microsoft Learn,Azure Fundamentals path,https://learn.microsoft.com/training/azure/,Cloud,Free,Exam paid,Good for Azure basics,planned

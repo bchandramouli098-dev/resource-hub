@@ -1,8 +1,9 @@
 ﻿# Productivity
 
-## In this folder
-- [Daily Security Study Template](./Daily-Security-Study-Template.md) - simple daily learning tracker.
-- [SOC Shift Handoff & Incident Notes Template](./SOC-Shift-Handoff-Template.md) - real-world shift handoff + case notes (evidence-first, no secrets).
+## In this folder (real files)
+- [Daily Security Study Template](./Daily-Security-Study-Template.md) - daily learning tracker.
+- [SOC Shift Handoff & Incident Notes Template](./SOC-Shift-Handoff-Template.md) - shift handoff + case notes (evidence-first).
+- [weekly-planner-template.md](./weekly-planner-template.md) - simple weekly planner for any goal.
 
 ## Tools (free/freemium)
 - Obsidian (personal knowledge) - https://obsidian.md/
@@ -10,5 +11,5 @@
 - Todoist - https://todoist.com/
 - Pomofocus - https://pomofocus.io/
 
-## SOC note
-Good notes save incidents. If it is not written down (timestamp, evidence, action), it did not happen.
+## Note
+Good notes save time. Write the timestamp, decision, and next action.

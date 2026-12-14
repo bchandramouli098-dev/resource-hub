@@ -2,6 +2,10 @@
 
 Only official/free/legal resources. No pirated uploads.
 
+## In this folder (real files)
+- [reading-log.csv](./reading-log.csv) - track what you read and what you applied.
+- [free-course-tracker.csv](./free-course-tracker.csv) - track legal/free courses across topics.
+
 ## Incident Response / SOC
 - **Dynamic Incident Response** (Joshua Wright, free CC BY 4.0) - https://dynamicincidentresponse.com/
   - Direct PDF: https://dynamicir.s3.amazonaws.com/dynamicir.pdf
@@ -20,12 +24,12 @@ Only official/free/legal resources. No pirated uploads.
 - **CISA Learning** (free cyber training; login.gov) - https://learning.cisa.gov/
 - **CISA NICCS Education & Training Catalog** - https://niccs.cisa.gov/education-training/catalog
 - **MITRE ATT&CK Training** - https://attack.mitre.org/resources/training/
-- **CyLab Security & Privacy Institute (CMU) - picoCTF / learning ecosystem** (legal/free learning) - https://picoctf.org/
+- **picoCTF / learning ecosystem** (legal/free learning) - https://picoctf.org/
 
-## Fresh free training (checked 2026, legal)
+## Fresh free training (checked, legal)
 - **Splunk Free Training** (SOC/defense analyst courses, SIEM/SOAR/UBA intros) - https://www.splunk.com/en_us/training/free-courses/overview.html
-- **Microsoft Sentinel Training Lab** (official open-source lab; deploys sample data + exercises) - https://github.com/Azure/Azure-Sentinel/tree/master/Tools/Sentinel-Training-Lab
-- **AWS Skill Builder** (900+ free digital courses; check access label per item) - https://skillbuilder.aws/
+- **Microsoft Sentinel Training Lab** (official open-source lab; deploys sample data + exercises) - https://github.com/Azure/Azure-Sentinel/tree/master/Solutions/Training/Azure-Sentinel-Training-Lab
+- **AWS Skill Builder** (free digital courses; check access label per item) - https://skillbuilder.aws/
 - **Linux Foundation Free Courses** (DevOps/SRE/Linux/K8s; audit/free options) - https://training.linuxfoundation.org/resources/?_sft_content_type=free-course
 
 ## Notes
@@ -33,4 +37,4 @@ Only official/free/legal resources. No pirated uploads.
 - If a book is "free to read" but not redistributable, link it-don''t copy it into this repo.
 - "Free" is not the same as "free to redistribute" - check license before downloading/uploading files.
 
-*My rule: if I can''t prove it''s legal to host, I only link to the official source.*
+*Rule: if I can''t prove it''s legal to host, I only link to the official source.*

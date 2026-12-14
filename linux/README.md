@@ -1,8 +1,9 @@
 ﻿# Linux
 
-## In this folder
+## In this folder (real files)
 - [Linux Permissions Practice](./linux-permissions-practice.md) - hands-on chmod/chown/umask practice.
-- [journalctl Triage Cheatsheet](./journalctl-triage-cheatsheet.md) - evidence-first service/log triage commands.
+- [journalctl Triage Cheatsheet](./journalctl-triage-cheatsheet.md) - service/log triage commands.
+- [system_health_snapshot.sh](./system_health_snapshot.sh) - read-only health snapshot script (CPU/mem/disk/ports/services).
 
 ## Learn (legal/free)
 - Linux Journey - https://linuxjourney.com/

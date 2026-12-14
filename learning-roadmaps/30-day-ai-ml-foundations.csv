@@ -1,0 +1,11 @@
+day,focus,task,resource,output,status
+1,Python,Review Python basics (functions, loops, files),https://docs.python.org/3/tutorial/,Small script that reads/writes CSV,todo
+2,Data,Profile a CSV dataset,ai-ml/csv_quick_profile.py,Profile report for 1 dataset,todo
+3,Math,Learn mean/median/std/percentiles,https://www.khanacademy.org/math/statistics-probability,Notes + 5 examples,todo
+4,Pandas,Load/filter/group data,https://pandas.pydata.org/docs/getting_started/index.html,Notebook/script with 5 queries,todo
+5,Visualization,Plot distributions and trends,https://matplotlib.org/stable/tutorials/index.html,3 charts with labels,todo
+6,ML basics,Understand train/test split + leakage,https://scikit-learn.org/stable/common_pitfalls.html,Short notes,todo
+7,ML basics,Train first classifier (logistic regression),https://scikit-learn.org/stable/getting_started.html,Working baseline model,todo
+8,Evaluation,Use confusion matrix/precision/recall,https://scikit-learn.org/stable/modules/model_evaluation.html,Metric comparison table,todo
+9,Features,Try feature scaling + encoding,https://scikit-learn.org/stable/modules/preprocessing.html,Before/after metrics,todo
+10,Project,Build a small spam/phishing text baseline,https://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html,Reproducible script + README notes,todo
