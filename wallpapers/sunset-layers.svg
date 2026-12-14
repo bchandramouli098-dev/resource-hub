@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#1e3a5f"/>
+      <stop offset="100%" stop-color="#f4a261"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <circle cx="1380" cy="420" r="90" fill="#ffe8a3" opacity="0.95"/>
+  <path d="M0 720 L180 560 L360 700 L560 500 L760 680 L960 520 L1160 700 L1360 560 L1560 690 L1760 560 L1920 640 L1920 1080 L0 1080 Z" fill="#264653" opacity="0.95"/>
+  <path d="M0 820 L220 700 L420 800 L640 640 L860 780 L1080 660 L1300 800 L1500 700 L1700 790 L1920 730 L1920 1080 L0 1080 Z" fill="#1d3557" opacity="0.95"/>
+  <path d="M0 920 L200 860 L420 900 L620 840 L860 910 L1080 860 L1320 920 L1540 860 L1760 900 L1920 860 L1920 1080 L0 1080 Z" fill="#14213d"/>
+  <text x="120" y="120" font-family="Georgia, serif" font-size="42" fill="#f8f9fa" opacity="0.85">Make room for what matters.</text>
+</svg>
