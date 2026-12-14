@@ -1,23 +1,24 @@
 ﻿# Wallpapers (Legal / Original)
 
-Goal: clean, high-quality wallpapers (SOC/tech/minimal/calm styles).
-Rule: **only original or royalty-free/CC0** images. No game-art rips.
+Clean, professional wallpapers for desktop/mobile. 
+**Rule:** only original work or properly licensed royalty-free/CC0 images. No copyrighted game/movie art rips.
 
 ## In this folder (original)
-- `blue-team-grid.svg` - original dark SOC/Blue Team wallpaper (CC BY 4.0, made for this repo).
+- `blue-team-grid.svg` - original dark grid wallpaper (CC BY 4.0, made for this repo).
+- `soc-triage-flow.svg` - original technical diagram wallpaper (CC BY 4.0, made for this repo).
 
-## Ideas (original styles we can create)
-- Dark blue SOC dashboard abstract (no logos/text)
-- Minimal "focus" wallpaper with calm gradient
-- Cyber grid / shield / network nodes (generic)
-- Monument-valley-inspired *style* (geometric, pastel, original shapes) - not copied game art
-- Shadow-fight-inspired *mood* (dark silhouette, red/blue glow, original) - not copied game art
+## Original styles to create (safe/professional)
+- Minimal dark gradient (focus)
+- Geometric abstract (pastel or monochrome)
+- Topographic/contour lines
+- Subtle grid / blueprint style
+- Calm landscape silhouette (original shapes only)
 
-## Legal free sources (if we use external)
+## Legal free sources (if using external)
 - Unsplash - https://unsplash.com/ (check license per image)
 - Pexels - https://www.pexels.com/ (check license per image)
-- Wallhaven (check license) - https://wallhaven.cc/
+- Wallhaven - https://wallhaven.cc/ (check license per image)
 
 ## Folder plan
 - `wallpapers/original/` (made by us)
-- `wallpapers/cc0-royalty-free/` (downloaded with source+license note)
+- `wallpapers/cc0-royalty-free/` (downloaded with source + license note)
