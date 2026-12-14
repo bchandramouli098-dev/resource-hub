@@ -5,7 +5,8 @@ Clean, professional wallpapers for desktop/mobile.
 
 ## In this folder (original)
 - `blue-team-grid.svg` - original dark grid wallpaper (CC BY 4.0, made for this repo).
-- `soc-triage-flow.svg` - original technical diagram wallpaper (CC BY 4.0, made for this repo).
+- `incident-triage-flow.svg` - original technical diagram wallpaper (CC BY 4.0, made for this repo).
+- `focus-grid.svg` - original minimal focus wallpaper (CC BY 4.0, made for this repo).
 
 ## Original styles to create (safe/professional)
 - Minimal dark gradient (focus)

@@ -2,7 +2,6 @@
 
 ## In this folder (real files)
 - [Daily Security Study Template](./Daily-Security-Study-Template.md) - daily learning tracker.
-- [SOC Shift Handoff & Incident Notes Template](./SOC-Shift-Handoff-Template.md) - shift handoff + case notes (evidence-first).
 - [weekly-planner-template.md](./weekly-planner-template.md) - simple weekly planner for any goal.
 
 ## Tools (free/freemium)
