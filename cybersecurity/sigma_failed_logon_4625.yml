@@ -1,0 +1,21 @@
+﻿title: Multiple Failed Logons (Windows Security 4625)
+id: 7f8a7f2a-0001-4b2a-9d2c-soc-lab-example
+status: experimental
+description: Detects bursts of failed logons that may indicate brute force or password spraying. Tune threshold per environment.
+author: resource-hub (practice)
+date: 2026/12/23
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4625
+  timeframe: 10m
+  condition: selection | count(TargetUserName) by IpAddress > 10
+falsepositives:
+  - Users mistyping passwords
+  - Misconfigured services using stale credentials
+level: medium
+tags:
+  - attack.credential_access
+  - attack.t1110

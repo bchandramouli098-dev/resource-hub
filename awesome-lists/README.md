@@ -1,5 +1,9 @@
 ﻿# Awesome Lists
 
+## In this folder (real files)
+- [url_check.py](./url_check.py) - extract URLs from markdown and optionally check status.
+
+## Curated lists
 - sindresorhus/awesome - https://github.com/sindresorhus/awesome
 - awesome-security - https://github.com/sbilly/awesome-security
 - awesome-threat-detection - https://github.com/0x4D31/awesome-threat-detection

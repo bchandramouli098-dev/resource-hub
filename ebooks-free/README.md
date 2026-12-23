@@ -32,6 +32,11 @@ Only official/free/legal resources. No pirated uploads.
 - **AWS Skill Builder** (free digital courses; check access label per item) - https://skillbuilder.aws/
 - **Linux Foundation Free Courses** (DevOps/SRE/Linux/K8s; audit/free options) - https://training.linuxfoundation.org/resources/?_sft_content_type=free-course
 
+## AI / Data (free, legal)
+- **Microsoft AI for Beginners** (free/open-source 12-week curriculum) - https://github.com/microsoft/AI-For-Beginners
+- **Dive into Deep Learning (D2L)** (free/open interactive book, code + math + notebooks) - https://d2l.ai/
+- **Hugging Face Learn** (free courses for LLMs, agents, NLP, audio, etc.) - https://huggingface.co/learn
+
 ## Notes
 - I prefer linking to official sources instead of re-uploading copies.
 - If a book is "free to read" but not redistributable, link it-don''t copy it into this repo.

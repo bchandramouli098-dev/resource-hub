@@ -1,10 +1,12 @@
 ﻿# Scripts
 
-Small, safe, original utilities for SOC/learning workflows.
+Small, safe, original utilities for learning and automation workflows.
 No malware, no exploitation tools, no secrets.
 
 ## Available
 - `ioc_extract.py` - extract IPs/URLs/domains/emails/hashes from text; optional `--defang` for safe ticket sharing.
+- `defang.py` - defang/refang IOCs for safe sharing in tickets/chats.
+- `url_features.py` - extract URL features for analysis (no network calls).
 - `hash_file.py` - print SHA256 hash of a file.
 - `failed_login_finder.py` - parse auth.log-style file and show top failed-login users/IPs.
 - `log_timeline.py` - merge/sort multiple log files into a simple timestamped timeline (ISO + syslog formats).

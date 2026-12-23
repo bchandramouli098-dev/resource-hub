@@ -1,8 +1,9 @@
 ﻿# Productivity
 
 ## In this folder (real files)
-- [Daily Security Study Template](./Daily-Security-Study-Template.md) - daily learning tracker.
+- [Daily Study Template](./Daily-Study-Template.md) - daily learning tracker.
 - [weekly-planner-template.md](./weekly-planner-template.md) - simple weekly planner for any goal.
+- [pomodoro.py](./pomodoro.py) - terminal Pomodoro timer (work/break cycles).
 
 ## Tools (free/freemium)
 - Obsidian (personal knowledge) - https://obsidian.md/

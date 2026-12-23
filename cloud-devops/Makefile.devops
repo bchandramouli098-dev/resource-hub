@@ -1,0 +1,23 @@
+﻿# Makefile.devops - common local DevOps commands (copy/adapt per project)
+# Usage: make -f Makefile.devops help
+
+.PHONY: help docker-ps docker-logs docker-clean k8s-pods k8s-events
+
+help:
+	@echo "Targets: docker-ps docker-logs docker-clean k8s-pods k8s-events"
+
+docker-ps:
+	docker ps --format "table {{.Names}}\t{{.Status}}\t{{.Ports}}"
+
+docker-logs:
+	@test -n "$(NAME)" || (echo "NAME=container_name required" && exit 1)
+	docker logs --tail=200 -f "$(NAME)"
+
+docker-clean:
+	./docker_cleanup_safe.sh
+
+k8s-pods:
+	kubectl get pods -A -o wide
+
+k8s-events:
+	kubectl get events -A --sort-by=.metadata.creationTimestamp | tail -n 50

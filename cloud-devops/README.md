@@ -2,8 +2,9 @@
 
 ## In this folder (real files)
 - [Docker Troubleshooting (Real Problems)](./docker-troubleshooting-real-problems.md) - practical fixes.
-- [Cloud Incident Triage Checklist](./cloud-incident-triage-checklist.md) - first-response checklist for cloud alerts.
 - [github-actions-ci-python.yml](./github-actions-ci-python.yml) - real CI workflow example (lint + tests).
+- [docker_cleanup_safe.sh](./docker_cleanup_safe.sh) - safe Docker disk-usage/prune helper (dry-run by default).
+- [Makefile.devops](./Makefile.devops) - common Docker/Kubernetes command shortcuts.
 
 ## Learn (legal/free)
 - AWS Skill Builder (free digital courses; check access label) - https://skillbuilder.aws/
@@ -17,5 +18,11 @@
 - Google Cloud Free Tier (account required) - https://cloud.google.com/free
 - Play with Docker (free sandbox) - https://labs.play-with-docker.com/
 
+## DevOps tools (open-source/free)
+- kubectl (Kubernetes CLI) - https://kubernetes.io/docs/reference/kubectl/
+- k9s (terminal UI for Kubernetes) - https://k9scli.io/
+- Terraform (IaC) - https://developer.hashicorp.com/terraform
+- Ansible (automation/config) - https://docs.ansible.com/
+
 ## My note
-For cloud incidents: collect identity logs (CloudTrail/Entra/Activity), check IAM changes, snapshot evidence, then contain. No guessing from console screenshots alone.
+When debugging deployments: check pod events/logs first (`kubectl describe`, `kubectl logs`), confirm image/tag/env vars, then roll back if needed. Keep a small Makefile for repeatable commands.

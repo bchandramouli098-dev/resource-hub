@@ -3,10 +3,10 @@
 Curated legal/free AI-ML resources for learning and building.
 
 ## In this folder (real files)
-- [AI for SOC Notes](./AI-for-SOC-Notes.md) - safe/practical way to use AI in SOC work.
-- [url_features.py](./url_features.py) - defensive script to extract URL features (no network calls).
-- [log_anomaly_score.py](./log_anomaly_score.py) - z-score anomaly flagging for count-based logs/metrics (no ML deps).
+- [log_anomaly_score.py](./log_anomaly_score.py) - z-score anomaly flagging for count-based metrics (no ML deps).
 - [csv_quick_profile.py](./csv_quick_profile.py) - quick CSV profiler (missing values, uniques, numeric stats) without pandas.
+- [sample_housing.csv](./sample_housing.csv) - small sample dataset for regression practice.
+- [linear_regression_gd.py](./linear_regression_gd.py) - linear regression from scratch (gradient descent, no ML libs).
 
 ## Learn (legal/free)
 - Google Machine Learning Crash Course - https://developers.google.com/machine-learning/crash-course
@@ -14,6 +14,8 @@ Curated legal/free AI-ML resources for learning and building.
 - fast.ai (practical deep learning) - https://www.fast.ai/
 - Kaggle Learn (short free courses) - https://www.kaggle.com/learn
 - Hugging Face Learn - https://huggingface.co/learn
+- Microsoft AI for Beginners (free/open-source curriculum) - https://github.com/microsoft/AI-For-Beginners
+- Dive into Deep Learning (free/open interactive book) - https://d2l.ai/
 
 ## Tools / Libraries
 - scikit-learn - https://scikit-learn.org/
@@ -26,4 +28,5 @@ Curated legal/free AI-ML resources for learning and building.
 - Kaggle Notebooks (free tier) - https://www.kaggle.com/code
 
 ## My note
-Build small, measurable projects: CSV profiling, baseline classifier, anomaly scoring, text classifier. Keep datasets legal and document assumptions.
+Build small, measurable projects: CSV profiling, baseline regression/classifier, anomaly scoring, and simple text classifiers. Keep datasets legal, document assumptions, and measure results before adding complexity.
+Prefer explainable baselines first. If a model can't show why it produced a result, treat the output as a hint and validate it.

@@ -4,6 +4,7 @@ Legal open-source or officially free games only. No pirated copies.
 
 ## In this folder (real files)
 - [open-source-games-catalog.csv](./open-source-games-catalog.csv) - quick catalog with license/official links.
+- [terminal_guess_game.py](./terminal_guess_game.py) - small runnable terminal game (Python stdlib).
 
 ## Open-source picks
 - **0 A.D.** (open-source RTS) - https://play0ad.com/

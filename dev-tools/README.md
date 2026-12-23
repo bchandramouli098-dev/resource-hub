@@ -6,10 +6,12 @@ Useful free/open-source tools for developers.
 - [Git Quick Commands](./Git-Quick-Commands.md) - basic Git workflow.
 - [precommit_secrets_check.py](./precommit_secrets_check.py) - local pre-commit secrets scanner (defensive).
 - [markdown_toc.py](./markdown_toc.py) - generate/insert Markdown TOC for docs.
+- [port_check.py](./port_check.py) - quick TCP port check for local/dev service debugging.
 
 ## Tools
 - VS Code - https://code.visualstudio.com/
 - Git - https://git-scm.com/
+- GitHub CLI (`gh`, official/open source) - https://cli.github.com/
 - Docker - https://www.docker.com/
 - Podman (open-source container engine) - https://podman.io/
 - Postman (free tier) - https://www.postman.com/
@@ -24,3 +26,4 @@ Useful free/open-source tools for developers.
 
 ## Workflow tip
 Before trusting a tool in investigations or CI, test it on sample data and note the version. Reproducible tooling = reproducible results.
+For day-to-day SOC/dev work, keep a small "known-good" CLI set (`gh`, `jq`, `rg`) and verify outputs on sample data before using them in an incident timeline.

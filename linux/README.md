@@ -2,14 +2,21 @@
 
 ## In this folder (real files)
 - [Linux Permissions Practice](./linux-permissions-practice.md) - hands-on chmod/chown/umask practice.
-- [journalctl Triage Cheatsheet](./journalctl-triage-cheatsheet.md) - service/log triage commands.
+- [journalctl Cheatsheet](./journalctl-cheatsheet.md) - service/log troubleshooting commands.
 - [system_health_snapshot.sh](./system_health_snapshot.sh) - read-only health snapshot script (CPU/mem/disk/ports/services).
+- [disk_usage_report.sh](./disk_usage_report.sh) - disk/inode/largest-dir report (includes deleted-but-open file tip).
+- [sysctl_performance_tuning.conf](./sysctl_performance_tuning.conf) - example sysctl tuning (network/fs/vm) with test-before-prod notes.
+- [useful_bashrc_snippets.sh](./useful_bashrc_snippets.sh) - practical aliases/functions (`extract`, `mkcd`, git shortcuts).
 
 ## Learn (legal/free)
 - Linux Journey - https://linuxjourney.com/
 - The Linux Command Line (free book) - https://linuxcommand.org/tlcl.php
 - OverTheWire Bandit (practice) - https://overthewire.org/wargames/bandit/
 - Linux Foundation: Introduction to Linux (LFS101) - https://training.linuxfoundation.org/training/introduction-to-linux/
+- tldr pages (quick command examples, open source) - https://tldr.sh/
+- explainshell (break down shell commands) - https://explainshell.com/
 
 ## Notes
 Practice on a VM or WSL. Break things safely, then fix them.
+When triaging a box, start with basics (`who`, `last`, `ss -tulpn`, `ps auxf`, `journalctl -xe`) before running heavy tools - saves time and preserves context.
+
