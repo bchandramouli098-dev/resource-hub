@@ -4,12 +4,16 @@
 - [Daily Study Template](./Daily-Study-Template.md) - daily learning tracker.
 - [weekly-planner-template.md](./weekly-planner-template.md) - simple weekly planner for any goal.
 - [pomodoro.py](./pomodoro.py) - terminal Pomodoro timer (work/break cycles).
+- [meeting-notes-template.md](./meeting-notes-template.md) - actionable meeting notes with decisions/action items.
+- [habit-tracker.csv](./habit-tracker.csv) - simple daily habit tracker CSV.
 
 ## Tools (free/freemium)
 - Obsidian (personal knowledge) - https://obsidian.md/
 - Notion (free tier) - https://www.notion.so/
 - Todoist - https://todoist.com/
 - Pomofocus - https://pomofocus.io/
+- Microsoft OneNote (free templates/tips) - https://www.microsoft.com/en-us/microsoft-365/onenote/digital-note-taking-app
 
 ## Note
 Good notes save time. Write the timestamp, decision, and next action.
+

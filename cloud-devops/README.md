@@ -5,6 +5,7 @@
 - [github-actions-ci-python.yml](./github-actions-ci-python.yml) - real CI workflow example (lint + tests).
 - [docker_cleanup_safe.sh](./docker_cleanup_safe.sh) - safe Docker disk-usage/prune helper (dry-run by default).
 - [Makefile.devops](./Makefile.devops) - common Docker/Kubernetes command shortcuts.
+- [kubernetes/troubleshooting-lab](./kubernetes/troubleshooting-lab/README.md) - real CrashLoopBackOff practice manifest + kubectl diagnosis steps.
 
 ## Learn (legal/free)
 - AWS Skill Builder (free digital courses; check access label) - https://skillbuilder.aws/
@@ -21,8 +22,11 @@
 ## DevOps tools (open-source/free)
 - kubectl (Kubernetes CLI) - https://kubernetes.io/docs/reference/kubectl/
 - k9s (terminal UI for Kubernetes) - https://k9scli.io/
+- Kubernetes debug pods (official) - https://kubernetes.io/docs/tasks/debug/debug-application/debug-pods/
+- kind (local Kubernetes, open source) - https://kind.sigs.k8s.io/
 - Terraform (IaC) - https://developer.hashicorp.com/terraform
 - Ansible (automation/config) - https://docs.ansible.com/
 
 ## My note
 When debugging deployments: check pod events/logs first (`kubectl describe`, `kubectl logs`), confirm image/tag/env vars, then roll back if needed. Keep a small Makefile for repeatable commands.
+

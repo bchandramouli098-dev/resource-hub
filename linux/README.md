@@ -3,6 +3,7 @@
 ## In this folder (real files)
 - [Linux Permissions Practice](./linux-permissions-practice.md) - hands-on chmod/chown/umask practice.
 - [journalctl Cheatsheet](./journalctl-cheatsheet.md) - service/log troubleshooting commands.
+- [Lesser-Known Linux Admin Commands](./lesser-known-linux-admin-commands.md) - practical `findmnt`/`ss`/`namei`/`timeout` notes with official refs.
 - [system_health_snapshot.sh](./system_health_snapshot.sh) - read-only health snapshot script (CPU/mem/disk/ports/services).
 - [disk_usage_report.sh](./disk_usage_report.sh) - disk/inode/largest-dir report (includes deleted-but-open file tip).
 - [sysctl_performance_tuning.conf](./sysctl_performance_tuning.conf) - example sysctl tuning (network/fs/vm) with test-before-prod notes.
@@ -15,8 +16,11 @@
 - Linux Foundation: Introduction to Linux (LFS101) - https://training.linuxfoundation.org/training/introduction-to-linux/
 - tldr pages (quick command examples, open source) - https://tldr.sh/
 - explainshell (break down shell commands) - https://explainshell.com/
+- man7 Linux man-pages (official reference) - https://man7.org/linux/man-pages/
+- GNU coreutils manual (official) - https://www.gnu.org/software/coreutils/manual/
 
 ## Notes
 Practice on a VM or WSL. Break things safely, then fix them.
 When triaging a box, start with basics (`who`, `last`, `ss -tulpn`, `ps auxf`, `journalctl -xe`) before running heavy tools - saves time and preserves context.
+
 
