@@ -3,6 +3,7 @@
 Only official/free/legal resources. No pirated uploads.
 
 ## In this folder (real files)
+- [telugu-requested-books-legal-status.md](./telugu-requested-books-legal-status.md) - legal-only status/links for requested Telugu titles (no pirated uploads).
 - [reading-log.csv](./reading-log.csv) - track what you read and what you applied.
 - [free-course-tracker.csv](./free-course-tracker.csv) - track legal/free courses across topics.
 
@@ -43,3 +44,4 @@ Only official/free/legal resources. No pirated uploads.
 - "Free" is not the same as "free to redistribute" - check license before downloading/uploading files.
 
 *Rule: if I can''t prove it''s legal to host, I only link to the official source.*
+
