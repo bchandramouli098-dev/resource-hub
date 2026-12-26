@@ -10,6 +10,8 @@ Curated legal/free AI-ML resources for learning and building.
 
 ## Learn (legal/free)
 - Google Machine Learning Crash Course - https://developers.google.com/machine-learning/crash-course
+- scikit-learn common pitfalls (official) - https://scikit-learn.org/stable/common_pitfalls.html
+- scikit-learn train_test_split (official) - https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html
 - Microsoft Learn AI skills - https://learn.microsoft.com/training/browse/?subjects=artificial-intelligence
 - fast.ai (practical deep learning) - https://www.fast.ai/
 - Kaggle Learn (short free courses) - https://www.kaggle.com/learn
@@ -30,3 +32,4 @@ Curated legal/free AI-ML resources for learning and building.
 ## My note
 Build small, measurable projects: CSV profiling, baseline regression/classifier, anomaly scoring, and simple text classifiers. Keep datasets legal, document assumptions, and measure results before adding complexity.
 Prefer explainable baselines first. If a model can't show why it produced a result, treat the output as a hint and validate it.
+
