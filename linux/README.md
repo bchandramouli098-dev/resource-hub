@@ -8,6 +8,7 @@
 - [disk_usage_report.sh](./disk_usage_report.sh) - disk/inode/largest-dir report (includes deleted-but-open file tip).
 - [sysctl_performance_tuning.conf](./sysctl_performance_tuning.conf) - example sysctl tuning (network/fs/vm) with test-before-prod notes.
 - [useful_bashrc_snippets.sh](./useful_bashrc_snippets.sh) - practical aliases/functions (`extract`, `mkcd`, git shortcuts).
+- [check_listening_ports.sh](./check_listening_ports.sh) - read-only listener check (ss/netstat) with process ownership.
 
 ## Learn (legal/free)
 - Linux Journey - https://linuxjourney.com/
@@ -18,9 +19,12 @@
 - explainshell (break down shell commands) - https://explainshell.com/
 - man7 Linux man-pages (official reference) - https://man7.org/linux/man-pages/
 - GNU coreutils manual (official) - https://www.gnu.org/software/coreutils/manual/
+- Linux kernel admin guide (official) - https://docs.kernel.org/admin-guide/index.html
+- systemd documentation (official) - https://www.freedesktop.org/software/systemd/man/latest/
 
 ## Notes
 Practice on a VM or WSL. Break things safely, then fix them.
 When triaging a box, start with basics (`who`, `last`, `ss -tulpn`, `ps auxf`, `journalctl -xe`) before running heavy tools - saves time and preserves context.
+
 
 
