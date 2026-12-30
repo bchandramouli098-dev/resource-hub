@@ -3,6 +3,8 @@
 ## In this folder (real files)
 - [Docker Troubleshooting (Real Problems)](./docker-troubleshooting-real-problems.md) - practical fixes.
 - [github-actions-ci-python.yml](./github-actions-ci-python.yml) - real CI workflow example (lint + tests).
+- [github-actions-docker-build.yml](./github-actions-docker-build.yml) - real GitHub Actions Docker build workflow (no push/no secrets).
+- [docker-compose.web-healthcheck.yml](./docker-compose.web-healthcheck.yml) - minimal compose example with healthcheck + log rotation.
 - [docker_cleanup_safe.sh](./docker_cleanup_safe.sh) - safe Docker disk-usage/prune helper (dry-run by default).
 - [Makefile.devops](./Makefile.devops) - common Docker/Kubernetes command shortcuts.
 - [kubernetes/troubleshooting-lab](./kubernetes/troubleshooting-lab/README.md) - real CrashLoopBackOff practice manifest + kubectl diagnosis steps.
@@ -32,6 +34,11 @@
 - kind (local Kubernetes, open source) - https://kind.sigs.k8s.io/
 - Terraform (IaC) - https://developer.hashicorp.com/terraform
 - Ansible (automation/config) - https://docs.ansible.com/
+
+## CI/CD references (official/legal)
+- GitHub Actions docs - https://docs.github.com/en/actions
+- GitHub Actions workflow syntax - https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax
+- GitHub Actions starter workflows (open source) - https://github.com/actions/starter-workflows
 
 ## My note
 When debugging deployments: check pod events/logs first (`kubectl describe`, `kubectl logs`), confirm image/tag/env vars, then roll back if needed. Keep a small Makefile for repeatable commands.

@@ -1,0 +1,29 @@
+﻿# Minimal docker-compose example with healthcheck + restart policy.
+# Usage:
+#   docker compose -f docker-compose.web-healthcheck.yml up -d
+#   docker compose -f docker-compose.web-healthcheck.yml ps
+#   docker compose -f docker-compose.web-healthcheck.yml logs -f web
+
+services:
+  web:
+    image: nginx:1.27-alpine
+    container_name: demo-web
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1/ >/dev/null 2>&1 || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    # Keep logs bounded (prevents disk fill on small VMs)
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+# Notes:
+# - Healthcheck makes failures visible (`docker ps` shows healthy/unhealthy).
+# - For real apps, point healthcheck to /healthz endpoint and validate dependencies.

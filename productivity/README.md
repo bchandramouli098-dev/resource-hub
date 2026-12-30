@@ -3,6 +3,7 @@
 ## In this folder (real files)
 - [Daily Study Template](./Daily-Study-Template.md) - daily learning tracker.
 - [weekly-planner-template.md](./weekly-planner-template.md) - simple weekly planner for any goal.
+- [weekly_review_checklist.md](./weekly_review_checklist.md) - 15-20 min weekly review checklist (wins/blockers/next 3 outcomes).
 - [pomodoro.py](./pomodoro.py) - terminal Pomodoro timer (work/break cycles).
 - [meeting-notes-template.md](./meeting-notes-template.md) - actionable meeting notes with decisions/action items.
 - [habit-tracker.csv](./habit-tracker.csv) - simple daily habit tracker CSV.

@@ -1,0 +1,35 @@
+﻿# Example GitHub Actions workflow: build Docker image on push/PR.
+# Copy into .github/workflows/docker-build.yml
+# No registry push, no secrets. Safe baseline to validate Dockerfile builds.
+
+name: docker-build
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Build image (no push)
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: false
+          tags: app:ci-${{ github.sha }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+# Notes:
+# - Add a real Dockerfile at repo root before enabling.
+# - For push-to-registry, use secrets and least-privilege permissions (see official docs).
