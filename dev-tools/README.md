@@ -7,6 +7,7 @@ Useful free/open-source tools for developers.
 - [precommit_secrets_check.py](./precommit_secrets_check.py) - local pre-commit secrets scanner (defensive).
 - [markdown_toc.py](./markdown_toc.py) - generate/insert Markdown TOC for docs.
 - [port_check.py](./port_check.py) - quick TCP port check for local/dev service debugging.
+- [env_template_check.py](./env_template_check.py) - compare `.env.example` vs `.env` keys (no secret values printed); useful in CI.
 
 ## Tools
 - VS Code - https://code.visualstudio.com/
@@ -23,6 +24,12 @@ Useful free/open-source tools for developers.
 ## 2026 note (checked)
 - For Python projects, **uv** (Astral) is a fast open-source package/project manager: https://github.com/astral-sh/uv
 - For API testing in Git, **Bruno** stores collections as plain files (open source): https://www.usebruno.com/
+
+## Python packaging (official/free)
+- Python Packaging User Guide - https://packaging.python.org/
+- Writing `pyproject.toml` (official guide) - https://packaging.python.org/en/latest/guides/writing-pyproject-toml/
+- `pyproject.toml` specification - https://packaging.python.org/en/latest/specifications/pyproject-toml/
+- pip docs (official) - https://pip.pypa.io/en/stable/
 
 ## Workflow tip
 Before trusting a tool in investigations or CI, test it on sample data and note the version. Reproducible tooling = reproducible results.

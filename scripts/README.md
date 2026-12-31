@@ -12,6 +12,7 @@ No malware, no exploitation tools, no secrets.
 - `log_timeline.py` - merge/sort multiple log files into a simple timestamped timeline (ISO + syslog formats).
 - `sysmon_suspicious.py` - flag suspicious process-create events from Sysmon JSONL (LOLBins, encoded PowerShell, suspicious paths).
 - `jsonl_filter.py` - filter JSONL logs by field (equals/contains), supports dotted paths; useful for quick triage.
+- `duplicate_file_finder.py` - find duplicate files by SHA-256 (read-only), grouped by size/hash.
 
 ## Usage
 ```bash
@@ -22,8 +23,17 @@ python scripts/log_timeline.py auth.log app.log --out timeline.txt
 python scripts/log_timeline.py --year 2026 auth.log -
 python scripts/sysmon_suspicious.py --file labs/sysmon-detection/sample_sysmon.jsonl
 python scripts/jsonl_filter.py --file labs/sysmon-detection/sample_sysmon.jsonl --field EventID --equals 1 --count
+python scripts/duplicate_file_finder.py . --min-size 1024
 python scripts/jsonl_filter.py --file labs/sysmon-detection/sample_sysmon.jsonl --field CommandLine --contains "-enc" --ignore-case
 ```
 
 ## Safe-use note
 These are helpers for learning/triage. Always validate output before taking action (especially IOCs/blocks).
+
+
+## 2026 free additions (legal, checked)
+- Python `hashlib` docs (official) - https://docs.python.org/3/library/hashlib.html
+- Python `pathlib` docs (official) - https://docs.python.org/3/library/pathlib.html
+- Python `argparse` docs (official) - https://docs.python.org/3/library/argparse.html
+
+Notes (practical): when deduping, hash only after same-size grouping; keep scripts read-only by default and print a summary for auditability.

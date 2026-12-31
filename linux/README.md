@@ -10,6 +10,7 @@
 - [sysctl_performance_tuning.conf](./sysctl_performance_tuning.conf) - example sysctl tuning (network/fs/vm) with test-before-prod notes.
 - [useful_bashrc_snippets.sh](./useful_bashrc_snippets.sh) - practical aliases/functions (`extract`, `mkcd`, git shortcuts).
 - [check_listening_ports.sh](./check_listening_ports.sh) - read-only listener check (ss/netstat) with process ownership.
+- [backup_rotate.sh](./backup_rotate.sh) - timestamped tar.gz backup + keep-last-N rotation (safe prune in backup dir only).
 
 ## Learn (legal/free)
 - Linux Journey - https://linuxjourney.com/
@@ -30,3 +31,12 @@ When triaging a box, start with basics (`who`, `last`, `ss -tulpn`, `ps auxf`, `
 
 
 
+
+
+## 2026 free additions (legal, checked)
+- journalctl manual (official) - https://man7.org/linux/man-pages/man1/journalctl.1.html
+- systemd.service manual (official) - https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html
+- Linux kernel admin docs (official) - https://docs.kernel.org/admin-guide/
+- Ubuntu Server docs (official) - https://documentation.ubuntu.com/server/
+
+Notes (practical): when triaging a failed service, start with `systemctl status <svc>`, then `journalctl -u <svc> -b --no-pager`, then confirm config with `systemd-analyze verify` (test before prod).

@@ -7,6 +7,7 @@ Curated legal/free AI-ML resources for learning and building.
 - [csv_quick_profile.py](./csv_quick_profile.py) - quick CSV profiler (missing values, uniques, numeric stats) without pandas.
 - [sample_housing.csv](./sample_housing.csv) - small sample dataset for regression practice.
 - [linear_regression_gd.py](./linear_regression_gd.py) - linear regression from scratch (gradient descent, no ML libs).
+- [kmeans_simple.py](./kmeans_simple.py) - k-means clustering from scratch (2D demo or CSV columns, no ML deps).
 
 ## Learn (legal/free)
 - Google Machine Learning Crash Course - https://developers.google.com/machine-learning/crash-course
@@ -33,3 +34,11 @@ Curated legal/free AI-ML resources for learning and building.
 Build small, measurable projects: CSV profiling, baseline regression/classifier, anomaly scoring, and simple text classifiers. Keep datasets legal, document assumptions, and measure results before adding complexity.
 Prefer explainable baselines first. If a model can't show why it produced a result, treat the output as a hint and validate it.
 
+
+
+## 2026 free additions (legal, checked)
+- scikit-learn clustering user guide (official) - https://scikit-learn.org/stable/modules/clustering.html
+- scikit-learn Getting Started (official) - https://scikit-learn.org/stable/getting_started.html
+- Python `csv` module docs (official) - https://docs.python.org/3/library/csv.html
+
+Notes (practical): normalize/scale features before distance-based clustering; inspect inertia and cluster sizes, and validate on a holdout or domain checks.
