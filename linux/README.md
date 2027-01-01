@@ -10,6 +10,7 @@
 - [sysctl_performance_tuning.conf](./sysctl_performance_tuning.conf) - example sysctl tuning (network/fs/vm) with test-before-prod notes.
 - [useful_bashrc_snippets.sh](./useful_bashrc_snippets.sh) - practical aliases/functions (`extract`, `mkcd`, git shortcuts).
 - [check_listening_ports.sh](./check_listening_ports.sh) - read-only listener check (ss/netstat) with process ownership.
+- [logrotate_example.conf](./logrotate_example.conf) - safe logrotate example (rotation, compression, dateext, postrotate).
 - [backup_rotate.sh](./backup_rotate.sh) - timestamped tar.gz backup + keep-last-N rotation (safe prune in backup dir only).
 
 ## Learn (legal/free)
@@ -34,6 +35,8 @@ When triaging a box, start with basics (`who`, `last`, `ss -tulpn`, `ps auxf`, `
 
 
 ## 2026 free additions (legal, checked)
+- logrotate(8) manual (official) - https://man7.org/linux/man-pages/man8/logrotate.8.html
+- logrotate.conf(5) manual (official) - https://man7.org/linux/man-pages/man5/logrotate.conf.5.html
 - journalctl manual (official) - https://man7.org/linux/man-pages/man1/journalctl.1.html
 - systemd.service manual (official) - https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html
 - Linux kernel admin docs (official) - https://docs.kernel.org/admin-guide/

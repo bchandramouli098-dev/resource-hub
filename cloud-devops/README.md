@@ -6,12 +6,15 @@
 - [github-actions-docker-build.yml](./github-actions-docker-build.yml) - real GitHub Actions Docker build workflow (no push/no secrets).
 - [docker-compose.web-healthcheck.yml](./docker-compose.web-healthcheck.yml) - minimal compose example with healthcheck + log rotation.
 - [docker_cleanup_safe.sh](./docker_cleanup_safe.sh) - safe Docker disk-usage/prune helper (dry-run by default).
+- [k8s_pod_triage.sh](./k8s_pod_triage.sh) - read-only kubectl pod triage (status/describe/events/logs).
 - [Makefile.devops](./Makefile.devops) - common Docker/Kubernetes command shortcuts.
 - [kubernetes/troubleshooting-lab](./kubernetes/troubleshooting-lab/README.md) - real CrashLoopBackOff practice manifest + kubectl diagnosis steps.
 - [pre-deploy-checklist.md](./pre-deploy-checklist.md) - practical pre-deploy / rollback / observability checklist.
 - [nginx/nginx-reverse-proxy-example.conf](./nginx/nginx-reverse-proxy-example.conf) - minimal reverse proxy + health endpoint example.
 
 ## Learn (legal/free)
+- kubectl Quick Reference (official) - https://kubernetes.io/docs/reference/kubectl/quick-reference/
+- Debug Pods (official) - https://kubernetes.io/docs/tasks/debug/debug-application/debug-pods/
 - AWS Skill Builder (free digital courses; check access label) - https://skillbuilder.aws/
 - Microsoft Learn (Azure) - https://learn.microsoft.com/training/azure/
 - Google Cloud Skills Boost - https://www.cloudskillsboost.google/
