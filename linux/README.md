@@ -12,6 +12,7 @@
 - [check_listening_ports.sh](./check_listening_ports.sh) - read-only listener check (ss/netstat) with process ownership.
 - [logrotate_example.conf](./logrotate_example.conf) - safe logrotate example (rotation, compression, dateext, postrotate).
 - [backup_rotate.sh](./backup_rotate.sh) - timestamped tar.gz backup + keep-last-N rotation (safe prune in backup dir only).
+- [examples/systemd-timer/](./examples/systemd-timer/) - real systemd `.timer` + `.service` example for scheduled backup (with verify commands).
 
 ## Learn (legal/free)
 - Linux Journey - https://linuxjourney.com/
@@ -25,6 +26,9 @@
 - GNU coreutils manual (official) - https://www.gnu.org/software/coreutils/manual/
 - Linux kernel admin guide (official) - https://docs.kernel.org/admin-guide/index.html
 - systemd documentation (official) - https://www.freedesktop.org/software/systemd/man/latest/
+- systemd.timer(5) (official) - https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html
+- systemd.time(7) calendar spec (official) - https://www.freedesktop.org/software/systemd/man/latest/systemd.time.html
+- ArchWiki: systemd/Timers (practical examples) - https://wiki.archlinux.org/title/Systemd/Timers
 
 ## Notes
 Practice on a VM or WSL. Break things safely, then fix them.

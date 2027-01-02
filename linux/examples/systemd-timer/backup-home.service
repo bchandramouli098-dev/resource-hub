@@ -1,0 +1,12 @@
+[Unit]
+Description=Backup home directory (example)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+# Adjust user/paths before use. Keep backups on a separate disk.
+ExecStart=/usr/local/bin/backup_rotate.sh /home/example /var/backups/home 7
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7
